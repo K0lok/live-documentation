@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Detail Dokumentasi - Live Documentation ERP</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body data-page="detail">
+    <header class="app-header detail-header">
+      <div>
+        <a class="back-link" href="index.html">Kembali ke Dashboard</a>
+        <p class="eyebrow">Detail Dokumentasi Menu</p>
+        <h1 id="detailTitle">Live Documentation ERP</h1>
+        <p id="detailSubtitle" class="header-copy"></p>
+      </div>
+      <div class="header-actions">
+        <button class="ghost-button" type="button" data-preview-current>Preview</button>
+        <button class="ghost-button" type="button" data-edit-current>Edit</button>
+        <button class="ghost-button" type="button" data-review-current>Review</button>
+        <button class="ghost-button" type="button" data-approve-current>Approve</button>
+        <button class="ghost-button" type="button" data-print>Print / Export</button>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="detail-meta" id="detailMeta"></section>
+
+      <nav class="tabs" aria-label="Tab dokumentasi">
+        <button class="tab-button active" type="button" data-tab="overview">Overview</button>
+        <button class="tab-button" type="button" data-tab="flowchart">Flowchart</button>
+        <button class="tab-button" type="button" data-tab="erd">ERD</button>
+        <button class="tab-button" type="button" data-tab="dfd">DFD</button>
+        <button class="tab-button" type="button" data-tab="database">Database Mapping</button>
+        <button class="tab-button" type="button" data-tab="source">Source Mapping</button>
+        <button class="tab-button" type="button" data-tab="notes">Notes / Issue</button>
+      </nav>
+
+      <section class="tab-panel" id="tabPanel"></section>
+    </main>
+
+    <script src="assets/vendor/mermaid.min.js"></script>
+    <script src="assets/js/documentation-data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
